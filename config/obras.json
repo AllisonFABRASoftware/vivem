@@ -1,0 +1,97 @@
+{
+  "$comentario": "Registro de obras. Toda automação lê este arquivo. Lumiar entra à mão (cenário A); obras novas são gravadas pela automação (cenário B). 'ambiente' separa a cópia de teste da obra real; 'somenteLeitura' impede qualquer escrita na planilha.",
+  "obras": [
+    {
+      "id": "lumiar",
+      "nome": "Lumiar",
+      "ambiente": "producao",
+      "somenteLeitura": true,
+      "situacao": "em_preparacao",
+      "sienge": {
+        "obraId": 2014,
+        "empresaId": null,
+        "centroCustoId": null,
+        "cnpj": null
+      },
+      "onedrive": {
+        "driveId": "b!Ftf_l-p680qaLGrc5gHJI21pOaPEYaZJqzJGks-eNLb7FxgkGoHcT535GmybEENf",
+        "pastaRaiz": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR",
+        "pastaGerencial": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR/03.Engenharia/08. Planejamento e Medições/Gerencial",
+        "padraoPastaVigente": "Gerencial DD-MM-AA",
+        "padraoPlanilhaVigente": "Revisão DD-MM.xlsx",
+        "abaOrcamento": "Orçamento",
+        "colunaReorcado": "T"
+      },
+      "layoutOrcamento": {
+        "linhaCabecalho": 16,
+        "colunas": {
+          "nivel": "G",
+          "codigo": "H",
+          "insumo": "I",
+          "descricao": "J",
+          "unidade": "K",
+          "quantidade": "M",
+          "precoUnitario": "N",
+          "orcadoOriginal": "O",
+          "reorcado": "T",
+          "observacao": "R",
+          "fatorRevisao": "S",
+          "comentario": "U"
+        },
+        "nivelApropriacao": 5,
+        "nivelItem": 6
+      },
+      "responsaveis": {
+        "engenharia": null,
+        "gestor": null,
+        "recebedor": null
+      }
+    },
+    {
+      "id": "lumiar-teste",
+      "nome": "Lumiar Teste",
+      "ambiente": "teste",
+      "somenteLeitura": false,
+      "situacao": "em_preparacao",
+      "sienge": {
+        "obraId": 2014,
+        "empresaId": null,
+        "centroCustoId": null,
+        "cnpj": null
+      },
+      "onedrive": {
+        "driveId": "b!Ftf_l-p680qaLGrc5gHJI21pOaPEYaZJqzJGks-eNLb7FxgkGoHcT535GmybEENf",
+        "pastaRaiz": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR Teste",
+        "pastaGerencial": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR Teste/03.Engenharia/08. Planejamento e Medições/Gerencial",
+        "padraoPastaVigente": "Gerencial DD-MM-AA",
+        "padraoPlanilhaVigente": "Revisão DD-MM.xlsx",
+        "abaOrcamento": "Orçamento",
+        "colunaReorcado": "T"
+      },
+      "layoutOrcamento": {
+        "linhaCabecalho": 16,
+        "colunas": {
+          "nivel": "G",
+          "codigo": "H",
+          "insumo": "I",
+          "descricao": "J",
+          "unidade": "K",
+          "quantidade": "M",
+          "precoUnitario": "N",
+          "orcadoOriginal": "O",
+          "reorcado": "T",
+          "observacao": "R",
+          "fatorRevisao": "S",
+          "comentario": "U"
+        },
+        "nivelApropriacao": 5,
+        "nivelItem": 6
+      },
+      "responsaveis": {
+        "engenharia": null,
+        "gestor": null,
+        "recebedor": null
+      }
+    }
+  ]
+}
