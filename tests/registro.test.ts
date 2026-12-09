@@ -21,6 +21,6 @@ test("sem configuração, a rotina roda em teste", () => {
 test("obra de teste apontando para a pasta real é rejeitada", () => {
   const ruim = structuredClone(registro);
   const teste = ruim.obras.find((o) => o.id === "lumiar-teste")!;
-  teste.onedrive.pastaRaiz = "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR";
+  teste.onedrive.pastaRaiz = "1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/Lumiar";
   assert.ok(validarRegistro(ruim).some((e) => e.includes("Teste")));
 });

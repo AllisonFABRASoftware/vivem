@@ -28,7 +28,7 @@
 - Webhooks: `POST /hooks` com `url`, `events` e `token`.
 
 ## Ambiente de teste
-- Cópia completa do Lumiar em `1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR Teste` (obra `lumiar-teste` no registro). Planilha: `…/08. Planejamento e Medições/Gerencial/Gerencial 05-11-26/Revisão 05-11.xlsx`.
+- Cópia completa do Lumiar em `1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/LUMIAR Teste` (obra `lumiar-teste` no registro). Planilha: `…/08. Planejamento e Medições/Gerencial/Gerencial 05-11-26/Revisão 05-11.xlsx`.
 - A obra real fica somente leitura até a liberação. A rotina roda em `AUTOMACAO_AMBIENTE=teste` por padrão.
 - Os fluxos "Ler orçamento" e "Inserir insumo" devem ser testados apontando para o arquivo da pasta Teste.
 
@@ -36,7 +36,7 @@
 | Quem | O quê |
 |---|---|
 | Tecnologia | Usuário de API do Sienge (subdomínio, usuário, senha) |
-| Tecnologia | Licença Power Automate Premium; confirmar Power Apps no plano |
+| Tecnologia | ~~Licença Power Automate Premium~~ (confirmada em 09/12/2026); confirmar Power Apps no plano |
 | Tecnologia | Salvar os Office Scripts e montar os fluxos "Ler orçamento" e "Inserir insumo" ([power-automate.md](power-automate.md)) |
 | Tecnologia | Mover as pastas das obras para um site do SharePoint |
 | Engenharia | De-para de apropriações planilha gerencial × Sienge |

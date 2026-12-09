@@ -14,7 +14,7 @@ import { carregarRegistro } from "../src/registro/obras.ts";
 const registro = await carregarRegistro();
 const obra = registro.obras.find((o) => o.id === "lumiar-teste")!;
 const obraReal = registro.obras.find((o) => o.id === "lumiar")!;
-const arquivo = { driveId: obra.onedrive.driveId, caminho: `${obra.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
+const arquivo = { driveId: obra.onedrive.driveId, itemId: "ITEM-TESTE", caminho: `${obra.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
 
 test("converte letras de coluna", () => {
   assert.equal(letraParaIndice("A"), 0);
@@ -66,6 +66,7 @@ test("lê apropriações pelo fluxo e monta a inclusão no último item", async 
   assert.equal(ap.length, 2);
   assert.equal(chamadas[0].corpo.colunaInicial, "G");
   assert.equal(chamadas[0].corpo.linhaCabecalho, 16);
+  assert.deepEqual(chamadas[0].corpo.arquivo, { site: obra.onedrive.site, ...arquivo });
 
   const r = await c.inserirInsumo(obra, arquivo, ap[0], {
     insumo: "70001", descricao: "CABO 10MM", unidade: "M", quantidade: 500, precoUnitario: 6, observacao: "Aprovado pelo gestor",
@@ -76,6 +77,28 @@ test("lê apropriações pelo fluxo e monta a inclusão no último item", async 
   assert.equal(JSON.parse(String(chamadas[1].corpo.layoutJson)).reorcado, "T");
 });
 
+test("espera a resposta assíncrona do fluxo (202 + Location)", async () => {
+  const urls: string[] = [];
+  const respostas = [
+    new Response(null, { status: 202, headers: { location: "https://fluxo/status/1", "retry-after": "5" } }),
+    new Response(null, { status: 202, headers: { location: "https://fluxo/status/1" } }),
+    new Response(JSON.stringify(respostaLeitura), { status: 200 }),
+  ];
+  const f = (async (url: string) => { urls.push(url); return respostas.shift()!; }) as unknown as typeof fetch;
+  const esperas: number[] = [];
+  const c = new ClienteFluxos({ lerOrcamento: "https://fluxo/ler", inserirInsumo: "https://fluxo/inserir" }, f, { esperar: async (ms) => { esperas.push(ms); } });
+  const ap = await c.lerApropriacoes(obra, arquivo);
+  assert.equal(ap.length, 2);
+  assert.deepEqual(urls, ["https://fluxo/ler", "https://fluxo/status/1", "https://fluxo/status/1"]);
+  assert.deepEqual(esperas, [5000, 10000]);
+});
+
+test("desiste quando o fluxo passa do tempo limite", async () => {
+  const f = (async () => new Response(null, { status: 202, headers: { location: "https://fluxo/status/1" } })) as unknown as typeof fetch;
+  const c = new ClienteFluxos({ lerOrcamento: "https://fluxo/ler", inserirInsumo: "https://fluxo/inserir" }, f, { esperar: async () => {}, limiteMs: 25_000 });
+  await assert.rejects(c.lerApropriacoes(obra, arquivo), /não terminou/);
+});
+
 test("apropriação sem itens não é incluída automaticamente", () => {
   const vazia = { linha: 20, codigo: "01.01.01.02.02", descricao: "X", orcadoOriginal: 0, reorcado: 0, itens: [], linhaParaInserir: 21 };
   assert.throws(() => parametrosInsercao(obra, vazia, {
@@ -84,12 +107,12 @@ test("apropriação sem itens não é incluída automaticamente", () => {
 });
 
 test("obra real (somente leitura) nunca recebe escrita", () => {
-  const arquivoReal = { driveId: obraReal.onedrive.driveId, caminho: `${obraReal.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
+  const arquivoReal = { driveId: obraReal.onedrive.driveId, itemId: "ITEM-REAL", caminho: `${obraReal.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
   assert.throws(() => garantirEscritaPermitida(obraReal, arquivoReal), /somente leitura/);
 });
 
 test("obra de teste não escreve em arquivo da pasta real", () => {
-  const arquivoReal = { driveId: obra.onedrive.driveId, caminho: `${obraReal.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
+  const arquivoReal = { driveId: obra.onedrive.driveId, itemId: "ITEM-REAL", caminho: `${obraReal.onedrive.pastaGerencial}/Gerencial 05-11-26/Revisão 05-11.xlsx` };
   assert.throws(() => garantirEscritaPermitida(obra, arquivoReal), /não pertence/);
   assert.doesNotThrow(() => garantirEscritaPermitida(obra, arquivo));
 });
