@@ -1,7 +1,7 @@
 # Fluxos do Power Automate
 
 O Power Automate só dispara e repassa. Nenhuma regra de negócio mora nos fluxos; elas ficam no Claude (este repositório).
-Todos os fluxos ficam na conta de Tecnologia. Os gatilhos e ações HTTP exigem licença **Power Automate Premium**.
+Todos os fluxos ficam na conta de Tecnologia. Os gatilhos e ações HTTP exigem licença **Power Automate Premium** (a conta de Tecnologia tem).
 
 ## Planilha gerencial (Office Scripts)
 
