@@ -25,7 +25,9 @@ export interface RespostaInsercao {
 /** Arquivo da planilha vigente, como o Power Automate precisa para "Executar script". */
 export interface ArquivoPlanilha {
   driveId: string;
-  /** Caminho completo a partir da raiz do drive. */
+  /** Id do item no drive (o "Executar script" só aceita o id, não o caminho). */
+  itemId: string;
+  /** Caminho completo a partir da raiz do drive. Usado para conferir a pasta da obra. */
   caminho: string;
 }
 
@@ -100,15 +102,27 @@ export function garantirEscritaPermitida(obra: Obra, arquivo: ArquivoPlanilha): 
 
 // ---------- chamadas
 
+function comSite(obra: Obra, arquivo: ArquivoPlanilha) {
+  return { site: obra.onedrive.site, ...arquivo };
+}
+
 export class ClienteFluxos {
   private readonly urlLer: string;
   private readonly urlInserir: string;
   private readonly f: typeof fetch;
+  private readonly esperar: (ms: number) => Promise<void>;
+  private readonly limiteMs: number;
 
-  constructor(urls: { lerOrcamento: string; inserirInsumo: string }, f: typeof fetch = fetch) {
+  constructor(
+    urls: { lerOrcamento: string; inserirInsumo: string },
+    f: typeof fetch = fetch,
+    opcoes: { esperar?: (ms: number) => Promise<void>; limiteMs?: number } = {},
+  ) {
     this.urlLer = urls.lerOrcamento;
     this.urlInserir = urls.inserirInsumo;
     this.f = f;
+    this.esperar = opcoes.esperar ?? ((ms) => new Promise((r) => setTimeout(r, ms)));
+    this.limiteMs = opcoes.limiteMs ?? 15 * 60_000;
   }
 
   static doAmbiente(env: NodeJS.ProcessEnv = process.env): ClienteFluxos {
@@ -121,7 +135,7 @@ export class ClienteFluxos {
   async lerApropriacoes(obra: Obra, arquivo: ArquivoPlanilha): Promise<Apropriacao[]> {
     const { colunaInicial, colunaFinal } = faixaDoLayout(obra.layoutOrcamento);
     const resp = await this.post<RespostaLeitura>(this.urlLer, {
-      arquivo,
+      arquivo: comSite(obra, arquivo),
       aba: obra.onedrive.abaOrcamento,
       linhaCabecalho: obra.layoutOrcamento.linhaCabecalho,
       colunaInicial,
@@ -132,11 +146,25 @@ export class ClienteFluxos {
 
   async inserirInsumo(obra: Obra, arquivo: ArquivoPlanilha, apropriacao: Apropriacao, insumo: InsumoAprovado): Promise<RespostaInsercao> {
     garantirEscritaPermitida(obra, arquivo);
-    return this.post<RespostaInsercao>(this.urlInserir, { arquivo, ...parametrosInsercao(obra, apropriacao, insumo) });
+    return this.post<RespostaInsercao>(this.urlInserir, { arquivo: comSite(obra, arquivo), ...parametrosInsercao(obra, apropriacao, insumo) });
   }
 
+  /**
+   * Os fluxos respondem de forma assíncrona: 202 com o cabeçalho Location, que é consultado
+   * até vir a resposta final. O Excel pode levar minutos para abrir a planilha gerencial.
+   */
   private async post<T>(url: string, corpo: unknown): Promise<T> {
-    const resp = await this.f(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) });
+    let resp = await this.f(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) });
+    let gasto = 0;
+    while (resp.status === 202) {
+      const local = resp.headers.get("location");
+      if (!local) throw new Error("Fluxo do Power Automate respondeu 202 sem o endereço para consultar o resultado");
+      const ms = Math.max(1, Number(resp.headers.get("retry-after") ?? "10")) * 1000;
+      gasto += ms;
+      if (gasto > this.limiteMs) throw new Error(`Fluxo do Power Automate não terminou em ${this.limiteMs / 60_000} min`);
+      await this.esperar(ms);
+      resp = await this.f(local, { method: "GET" });
+    }
     if (!resp.ok) throw new Error(`Fluxo do Power Automate respondeu ${resp.status}: ${await resp.text()}`);
     return (await resp.json()) as T;
   }

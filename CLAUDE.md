@@ -24,5 +24,5 @@ Automação de orçamento de obra da construtora Vivem. Fluxos aprovados (versã
 
 ## Segurança
 - Credenciais só por variável de ambiente (`.env.example`). Nunca commitar `.env`.
-- Testes só na obra `lumiar-teste` (pasta `01.LUMIAR Teste`, cópia completa do Lumiar). A obra `lumiar` (dados reais) está com `somenteLeitura: true` e o código recusa qualquer escrita nela.
+- Testes só na obra `lumiar-teste` (pasta `1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/LUMIAR Teste`, cópia completa do Lumiar). A obra `lumiar` (dados reais) está com `somenteLeitura: true` e o código recusa qualquer escrita nela.
 - A obra real e a cópia usam o mesmo código no Sienge (2014). Quem decide qual pasta recebe o resultado é `AUTOMACAO_AMBIENTE` (padrão `teste`).

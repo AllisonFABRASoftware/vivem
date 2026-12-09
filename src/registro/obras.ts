@@ -19,6 +19,8 @@ export interface Obra {
     cnpj: string | null;
   };
   onedrive: {
+    /** Endereço do OneDrive/SharePoint dono da pasta (campo "Local" do Executar script). */
+    site: string;
     driveId: string;
     pastaRaiz: string;
     pastaGerencial: string;

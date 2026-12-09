@@ -14,9 +14,10 @@
         "cnpj": null
       },
       "onedrive": {
+        "site": "https://vivem-my.sharepoint.com/personal/gustavo_baggio_vivem_com_br",
         "driveId": "b!Ftf_l-p680qaLGrc5gHJI21pOaPEYaZJqzJGks-eNLb7FxgkGoHcT535GmybEENf",
-        "pastaRaiz": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR",
-        "pastaGerencial": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR/03.Engenharia/08. Planejamento e Medições/Gerencial",
+        "pastaRaiz": "1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/Lumiar",
+        "pastaGerencial": "1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/Lumiar/03.Engenharia/08. Planejamento e Medições/Gerencial",
         "padraoPastaVigente": "Gerencial DD-MM-AA",
         "padraoPlanilhaVigente": "Revisão DD-MM.xlsx",
         "abaOrcamento": "Orçamento",
@@ -60,9 +61,10 @@
         "cnpj": null
       },
       "onedrive": {
+        "site": "https://vivem-my.sharepoint.com/personal/gustavo_baggio_vivem_com_br",
         "driveId": "b!Ftf_l-p680qaLGrc5gHJI21pOaPEYaZJqzJGks-eNLb7FxgkGoHcT535GmybEENf",
-        "pastaRaiz": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR Teste",
-        "pastaGerencial": "1.VIVEM/2.EMPREENDIMENTOS/01.LUMIAR Teste/03.Engenharia/08. Planejamento e Medições/Gerencial",
+        "pastaRaiz": "1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/LUMIAR Teste",
+        "pastaGerencial": "1.VIVEM/1.DEPARTAMENTOS/Tecnologia/Empreendimentos/LUMIAR Teste/03.Engenharia/08. Planejamento e Medições/Gerencial",
         "padraoPastaVigente": "Gerencial DD-MM-AA",
         "padraoPlanilhaVigente": "Revisão DD-MM.xlsx",
         "abaOrcamento": "Orçamento",

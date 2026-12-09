@@ -5,8 +5,9 @@
  * Segurança:
  *  - Confere se a apropriação e o último item ainda estão nas linhas informadas (a planilha pode ter mudado
  *    desde a leitura). Se não estiverem, não altera nada e devolve ok=false.
- *  - Insere a linha NA POSIÇÃO do último item (ele desce uma linha). Assim a nova linha fica dentro da
- *    faixa da soma da apropriação (ex.: =SUM(T24:T48)) e o Excel ajusta a fórmula sozinho.
+ *  - Insere uma linha NA POSIÇÃO do último item, para a faixa da soma da apropriação crescer sozinha
+ *    (ex.: =SUM(T24:T48) vira =SUM(T24:T49)). Depois o último item volta para a linha dele e o insumo
+ *    novo fica logo abaixo, ainda dentro da soma. Resultado: o insumo novo é o último item da apropriação.
  *  - Não mexe em colunas, abas nem na linha da apropriação.
  *
  * Parâmetros:
@@ -63,14 +64,15 @@ function main(
   }
   if (!(quantidade > 0) || !(precoUnitario >= 0)) return falha("Quantidade ou preço inválido");
 
-  // 2. Insere a linha nova na posição do último item; o último item desce para linhaUltimoItem + 1.
+  // 2. Insere uma linha na posição do último item: a faixa da soma cresce e o último item desce uma linha.
   planilha.getRange(`${linhaUltimoItem}:${linhaUltimoItem}`).insert(ExcelScript.InsertShiftDirection.down);
-  const nova = linhaUltimoItem;
-  const modelo = linhaUltimoItem + 1;
+  const nova = linhaUltimoItem + 1;
 
-  // 3. Copia formato e fórmulas da linha modelo (fórmulas relativas se ajustam), depois grava os dados.
-  planilha.getRange(`${nova}:${nova}`).copyFrom(planilha.getRange(`${modelo}:${modelo}`), ExcelScript.RangeCopyType.all);
-  // Mantém só as fórmulas copiadas; valores fixos do item modelo não podem ficar na linha nova.
+  // 3. Devolve o último item para a linha dele (cópia exata: valores, fórmulas e formato).
+  planilha.getRange(`${linhaUltimoItem}:${linhaUltimoItem}`).copyFrom(planilha.getRange(`${nova}:${nova}`), ExcelScript.RangeCopyType.all);
+
+  // 4. A linha de baixo vira o insumo novo: mantém só as fórmulas (já relativas a ela) e o formato,
+  //    apaga os valores fixos do item antigo e grava os dados do item aprovado.
   const usada = planilha.getUsedRange(true);
   const linhaNova = usada ? planilha.getRange(`${nova}:${nova}`).getIntersection(usada) : undefined;
   if (linhaNova) {
@@ -94,7 +96,7 @@ function main(
   celula(c.fatorRevisao, nova).setValue(1);
   celula(c.comentario, nova).setValue("");
 
-  // 4. Confere se a soma da apropriação na coluna de reorçado alcança a nova linha.
+  // 5. Confere se a soma da apropriação na coluna de reorçado alcança a nova linha.
   const formula = String(celula(c.reorcado, linhaApropriacao).getFormula());
   const faixa = /([A-Z]+)(\d+):([A-Z]+)(\d+)/.exec(formula);
   const incluida = !!faixa && Number(faixa[2]) <= nova && Number(faixa[4]) >= nova;
