@@ -36,6 +36,18 @@ URLs dos gatilhos vão em `POWER_AUTOMATE_LER_ORCAMENTO_URL` e `POWER_AUTOMATE_I
 
 - Inclusão (planilha de teste, apropriação 01.01.01.02.02): o insumo entrou, a soma da apropriação passou a pegar a linha nova (`=SUM(T24:T49)`) e o reorçado subiu o valor do item (70.305 → 70.605). No primeiro teste ele ficou antes do último item; o script foi corrigido e, no segundo teste, o insumo entrou **logo depois do último item** (linha 49), o item anterior ficou idêntico na linha 48 e a soma pegou a linha nova.
 
+## Webhook Sienge (`Vivem - Webhook Sienge`, criado e ligado em 12/12/2026)
+- Gatilho HTTP (POST), sem esquema (cada evento manda um corpo diferente).
+- **Primeira ação: responde 200 `{"recebido": true}`.** O Sienge espera no máximo 2,5 s; no teste a resposta levou ~0,3–0,9 s.
+- Monta o evento com os cabeçalhos do Sienge (`x-sienge-event`, `x-sienge-id`, `x-sienge-hook-id`, `x-sienge-tenant`), a hora e o corpo.
+- Só segue para os 4 eventos da automação; qualquer outro termina como "Cancelado".
+- **Ainda não chama a rotina do Claude** (a ação `Encaminhar_para_rotina_pendente` só guarda o evento). Entra quando a rotina existir.
+- **Cadastrar o webhook no Sienge sem `token`.** O Sienge manda o token como `Authorization: Bearer`, e o Power Automate recusa (401 `DirectApiRequestHasMoreThanOneAuthorization`) porque a URL já tem assinatura (SAS). A proteção é a URL secreta mais o `x-sienge-hook-id`: o fluxo só segue para o id do nosso webhook.
+- **Cadastrado no Sienge em 12/12/2026:** um webhook só, id `bc2186dc-b5ae-40d9-9bf3-827d891868f5`, com os 4 eventos. Se ele for recriado, trocar o id na condição `Evento_usado_pela_automacao` do fluxo.
+
+## Webhooks já cadastrados no Sienge
+Em 12/12/2026 o Sienge da Vivem já tinha 8 webhooks do CV CRM (`vivem.cvcrm.com.br`), entre eles `COST_CENTER_CREATED`. São de outra integração: **nunca alterar nem remover**. Os da automação entram como webhooks novos, apontando para o fluxo "Webhook Sienge".
+
 ## A confirmar
 - O script precisa ter acesso ao arquivo: hoje as pastas do Lumiar estão no OneDrive pessoal de um colaborador. A conta de Tecnologia precisa de permissão de edição, ou as pastas vão para um site do SharePoint.
 - Comportamento da soma da apropriação após a inserção (`somaIncluiNovaLinha`), testado primeiro numa **cópia** da planilha.

@@ -35,7 +35,7 @@
 ## Pendências para fechar a Fase 0
 | Quem | O quê |
 |---|---|
-| Tecnologia | Usuário de API do Sienge (subdomínio, usuário, senha) |
+| Tecnologia | ~~Usuário de API do Sienge~~ (criado e testado em 12/12/2026; falta liberar Cotações de Preços) |
 | Tecnologia | ~~Licença Power Automate Premium~~ (confirmada em 09/12/2026); confirmar Power Apps no plano |
 | Tecnologia | Salvar os Office Scripts e montar os fluxos "Ler orçamento" e "Inserir insumo" ([power-automate.md](power-automate.md)) |
 | Tecnologia | Mover as pastas das obras para um site do SharePoint |
