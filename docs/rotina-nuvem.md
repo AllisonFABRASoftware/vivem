@@ -25,6 +25,7 @@ Em claude.ai/code → ambientes (ícone de engrenagem do ambiente) → **Novo am
   SIENGE_SENHA=
   POWER_AUTOMATE_LER_ORCAMENTO_URL=
   POWER_AUTOMATE_INSERIR_INSUMO_URL=
+  POWER_AUTOMATE_ACUMULADO_URL=
   POWER_AUTOMATE_RESULTADO_URL=
   ```
   Os valores do Sienge são os mesmos do `.env` local. As URLs dos fluxos são copiadas do gatilho de cada fluxo no Power Automate. `POWER_AUTOMATE_RESULTADO_URL` fica vazia até o fluxo "Resultado" existir.
@@ -84,10 +85,11 @@ No fluxo "Vivem - Webhook Sienge", a ação `Encaminhar_para_rotina_pendente` vi
 - **De-para conferido (22/12/2026):** das 646 linhas, 580 OK, 8 corrigidas pelo cliente e 58 em dúvida (o cliente está verificando). As 588 conferidas valem em `config/depara-lumiar.json`. As em dúvida não descontam de nenhuma verba: o pedido sai como `conferencia_pendente`, a não ser que outro item dele tenha desvio.
 - **Verbas "Indiretos térreo":** cada código do Sienge cobre um grupo inteiro da planilha (ex.: piscina = grupo 01.02.10). Falta o cliente definir como tratar.
 - **Coluna T vazia (achado em 22/12/2026, leitura da planilha de teste de 08/12):** 286 das 735 apropriações têm a coluna T vazia no nível 5; o reorçado foi preenchido só no grupo acima (41 no nível 4, 192 no nível 3, 53 no nível 2). **Decisão do gestor (23/12/2026): com a T vazia, vale a soma da T dos itens quando for maior que o orçamento inicial (coluna O); senão, vale o inicial.** Hoje a soma dos itens vale em duas verbas: maquinário padrão (01.01.02.02.02) e hidráulica MO (01.02.03.40.02). T preenchida vale sempre, mesmo zero.
-- **Acumulado dos pedidos (23/12/2026):** `dados/acumulado-2014.json` guarda o valor de cada pedido por apropriação do Sienge. A conferência baixa a lista de pedidos e relê só os novos ou alterados (data de alteração ou valor total diferente). Pedido cancelado ou reprovado não conta; pedido ainda não autorizado conta.
-  - O arquivo tem valores de pedidos, por isso está no `.gitignore` e **a rotina na nuvem ainda não o tem**: até definir onde guardar, ela confere sem os pedidos anteriores e marca o saldo como provisório.
-  - Atualizar no computador: `npm run atualizar-acumulado -- 2014`.
-  - Para refazer do zero, apagar o arquivo e rodar o mesmo comando (cerca de 20 a 30 min para 757 pedidos).
+- **Acumulado dos pedidos (23/12/2026):** `acumulado-2014.json` guarda o valor de cada pedido por apropriação do Sienge. A conferência baixa a lista de pedidos e relê só os novos ou alterados (data de alteração ou valor total diferente). Pedido cancelado ou reprovado não conta; pedido ainda não autorizado conta.
+  - Fica na pasta da obra no OneDrive (raiz do LUMIAR Teste), lido e gravado pelo fluxo "Vivem - Acumulado". Sem `POWER_AUTOMATE_ACUMULADO_URL` no ambiente da nuvem, a rotina confere sem os pedidos anteriores e marca o saldo como provisório.
+  - A cópia local em `dados/` está no `.gitignore` porque tem valores de pedidos.
+  - Atualizar pelo computador: `npm run atualizar-acumulado -- 2014` (com a URL no `.env`, grava também no OneDrive; na primeira vez usa a cópia local).
+  - Para refazer do zero, apagar o arquivo do OneDrive e a cópia local e rodar o mesmo comando (cerca de 20 a 30 min para 757 pedidos).
 
 ## Obra nova: planilha gerencial gerada do Sienge (decidido em 15/12/2026, a fazer depois do Lumiar)
 - Botão "Gerar planilha gerencial" no Power Apps, apertado pela engenharia quando o orçamento da obra estiver pronto no Sienge.
