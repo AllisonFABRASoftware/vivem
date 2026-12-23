@@ -134,9 +134,13 @@ export async function carregarAcumulado(obraSienge: number): Promise<Acumulado> 
   }
 }
 
-/** Um pedido por linha, para a diferença no git ficar legível. */
-export async function gravarAcumulado(a: Acumulado): Promise<void> {
+/** Um pedido por linha, para o arquivo ficar legível. */
+export function textoDoAcumulado(a: Acumulado): string {
   const linhas = Object.keys(a.pedidos).map(Number).sort((x, y) => x - y).map((id) => `    "${id}": ${JSON.stringify(a.pedidos[id])}`);
+  return `{\n  "obraSienge": ${a.obraSienge},\n  "pedidos": {\n${linhas.join(",\n")}\n  }\n}\n`;
+}
+
+export async function gravarAcumulado(a: Acumulado): Promise<void> {
   await mkdir(new URL("./", caminhoDoAcumulado(a.obraSienge)), { recursive: true });
-  await writeFile(caminhoDoAcumulado(a.obraSienge), `{\n  "obraSienge": ${a.obraSienge},\n  "pedidos": {\n${linhas.join(",\n")}\n  }\n}\n`);
+  await writeFile(caminhoDoAcumulado(a.obraSienge), textoDoAcumulado(a));
 }

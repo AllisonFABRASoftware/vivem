@@ -21,6 +21,13 @@ Os scripts estão em `office-scripts/`. Para usar:
 
 URLs dos gatilhos vão em `POWER_AUTOMATE_LER_ORCAMENTO_URL` e `POWER_AUTOMATE_INSERIR_INSUMO_URL` (são secretas: quem tem a URL dispara o fluxo).
 
+## Acumulado dos pedidos (`Vivem - Acumulado`, criado e testado em 23/12/2026)
+- HTTP (POST) com `acao` (`ler` ou `gravar`), `site`, `pasta`, `nome` e, para gravar, `conteudo`. URL em `POWER_AUTOMATE_ACUMULADO_URL` (secreta).
+- `ler` devolve `{existe, conteudo}`; `gravar` substitui o arquivo e devolve `{ok}`. Resposta direta (~1 s).
+- **Trava:** só aceita a pasta do LUMIAR Teste (ação `Destino_permitido`) e nomes `acumulado-<número>.json`; o resto recebe 403. Para liberar outra obra, mudar essa ação.
+- Conexão: SharePoint da conta de Tecnologia.
+- Testado: pasta da obra real recusada, arquivo ausente, gravação, leitura com acentos e gravação por cima.
+
 ## Demais fluxos
 
 | Fluxo | Gatilho | O que faz |

@@ -106,6 +106,35 @@ function comSite(obra: Obra, arquivo: ArquivoPlanilha) {
   return { site: obra.onedrive.site, ...arquivo };
 }
 
+export interface OpcoesFluxo {
+  f?: typeof fetch;
+  esperar?: (ms: number) => Promise<void>;
+  limiteMs?: number;
+}
+
+/**
+ * Os fluxos respondem de forma assíncrona: 202 com o cabeçalho Location, que é consultado
+ * até vir a resposta final. O Excel pode levar minutos para abrir a planilha gerencial.
+ */
+export async function chamarFluxo<T>(url: string, corpo: unknown, opcoes: OpcoesFluxo = {}): Promise<T> {
+  const f = opcoes.f ?? fetch;
+  const esperar = opcoes.esperar ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
+  const limiteMs = opcoes.limiteMs ?? 15 * 60_000;
+  let resp = await f(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) });
+  let gasto = 0;
+  while (resp.status === 202) {
+    const local = resp.headers.get("location");
+    if (!local) throw new Error("Fluxo do Power Automate respondeu 202 sem o endereço para consultar o resultado");
+    const ms = Math.max(1, Number(resp.headers.get("retry-after") ?? "10")) * 1000;
+    gasto += ms;
+    if (gasto > limiteMs) throw new Error(`Fluxo do Power Automate não terminou em ${limiteMs / 60_000} min`);
+    await esperar(ms);
+    resp = await f(local, { method: "GET" });
+  }
+  if (!resp.ok) throw new Error(`Fluxo do Power Automate respondeu ${resp.status}: ${await resp.text()}`);
+  return (await resp.json()) as T;
+}
+
 export class ClienteFluxos {
   private readonly urlLer: string;
   private readonly urlInserir: string;
@@ -149,23 +178,7 @@ export class ClienteFluxos {
     return this.post<RespostaInsercao>(this.urlInserir, { arquivo: comSite(obra, arquivo), ...parametrosInsercao(obra, apropriacao, insumo) });
   }
 
-  /**
-   * Os fluxos respondem de forma assíncrona: 202 com o cabeçalho Location, que é consultado
-   * até vir a resposta final. O Excel pode levar minutos para abrir a planilha gerencial.
-   */
-  private async post<T>(url: string, corpo: unknown): Promise<T> {
-    let resp = await this.f(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) });
-    let gasto = 0;
-    while (resp.status === 202) {
-      const local = resp.headers.get("location");
-      if (!local) throw new Error("Fluxo do Power Automate respondeu 202 sem o endereço para consultar o resultado");
-      const ms = Math.max(1, Number(resp.headers.get("retry-after") ?? "10")) * 1000;
-      gasto += ms;
-      if (gasto > this.limiteMs) throw new Error(`Fluxo do Power Automate não terminou em ${this.limiteMs / 60_000} min`);
-      await this.esperar(ms);
-      resp = await this.f(local, { method: "GET" });
-    }
-    if (!resp.ok) throw new Error(`Fluxo do Power Automate respondeu ${resp.status}: ${await resp.text()}`);
-    return (await resp.json()) as T;
+  private post<T>(url: string, corpo: unknown): Promise<T> {
+    return chamarFluxo<T>(url, corpo, { f: this.f, esperar: this.esperar, limiteMs: this.limiteMs });
   }
 }
