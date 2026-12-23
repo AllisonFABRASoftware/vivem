@@ -97,6 +97,11 @@ export function lerOrcamento(linhas: LinhaPlanilha[], layout: LayoutOrcamento): 
   return apropriacoes;
 }
 
+/** Soma da coluna T dos itens (usada quando o total da apropriação está vazio). */
+export function somaReorcadoItens(a: Apropriacao): number {
+  return a.itens.reduce((s, i) => s + i.reorcado, 0);
+}
+
 /** Procura a apropriação que já tem o insumo (pelo código do insumo). */
 export function apropriacaoDoInsumo(apropriacoes: Apropriacao[], insumo: string): Apropriacao | undefined {
   return apropriacoes.find((a) => a.itens.some((i) => i.insumo === insumo));

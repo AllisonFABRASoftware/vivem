@@ -10,7 +10,7 @@ Automação de orçamento de obra da construtora Vivem. Fluxos aprovados (versã
 - **OneDrive/Excel**: planilhas gerenciais de cada obra. Leitura e escrita da aba Orçamento só pelos Office Scripts (`office-scripts/`) via fluxos do Power Automate (`src/planilha/fluxos.ts`); o conector do Claude lê só ~350 linhas por aba.
 
 ## Regras de negócio (não mudar sem o gestor)
-- Pedido × orçamento compara sempre com a **coluna T** (reorçado do mês) da aba `Orçamento` da planilha vigente, nunca com o orçamento original (coluna O).
+- Pedido × orçamento compara sempre com a **coluna T** (reorçado do mês) da aba `Orçamento` da planilha vigente. **Exceção (decisão do gestor, 23/12/2026):** se a célula da coluna T da apropriação estiver vazia, vale a soma da coluna T dos itens dela quando for maior que o orçamento inicial (coluna O); senão, vale o inicial. T preenchida vale sempre, mesmo zero.
 - Item novo entra na **linha da apropriação correta** (nível 5 do código em H), logo após o último item dela. Nunca no fim da planilha.
 - Desvio sem observação interna no pedido → alerta à engenharia. Com observação → aprovação do gestor.
 - Recebimento: nota sem pedido não descarrega; quantidade menor recebe com alerta; preço/quantidade maior, CNPJ divergente, boleto ≠ NF ou prazo curto → devolver/não descarregar. Detalhes em `src/regras/recebimento-nf.ts`.
