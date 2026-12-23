@@ -1,0 +1,2648 @@
+{
+  "$comentario": "De-para Sienge (orçamento da obra, planilha CUSTO DE OBRA) → apropriação da planilha gerencial (coluna H, nível 5). Vale para lumiar e lumiar-teste (mesma obra 2014). Conferido pelo cliente em 22/12/2026: 588 linhas valendo e 58 em dúvida. Linha em dúvida tem só 'sugestao' e não pode ser usada para descontar saldo.",
+  "obraSienge": 2014,
+  "mapa": {
+    "01.001.001.001": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.002": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.003": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.004": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.005": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.006": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.007": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.008": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.009": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.010": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.011": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.012": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.013": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.014": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.015": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.016": {
+      "planilha": "01.01.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.001.017": {
+      "planilha": "01.01.01.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.002.001": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.002": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.003": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.004": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.005": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.006": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.007": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.008": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.009": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.010": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.011": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.012": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.013": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.014": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.015": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.016": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.017": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.018": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.002.019": {
+      "planilha": "01.01.01.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.001": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.002": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.003": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.004": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.005": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.003.006": {
+      "planilha": "01.01.01.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.001": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.002": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.003": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.004": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.005": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.006": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.007": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.004.008": {
+      "planilha": "01.01.02.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.005.001": {
+      "planilha": "01.01.02.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.005.002": {
+      "planilha": "01.01.02.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.005.003": {
+      "planilha": "01.01.02.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.005.004": {
+      "planilha": "01.01.02.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.005.005": {
+      "planilha": "01.01.02.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.006.001": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.002": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.003": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.004": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.005": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.006": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.007": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.008": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.009": {
+      "planilha": "01.01.02.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.006.010": {
+      "planilha": "01.01.02.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.006.011": {
+      "sugestao": "01.01.02.02.06",
+      "situacao": "duvida",
+      "duvida": "a apropriação da cremalheira (01.01.02.02.06) não tem insumo de elétrica. O material elétrico do canteiro está em 01.01.03.02.04 (instalações de canteiro). Definir qual verba usar"
+    },
+    "01.001.006.012": {
+      "sugestao": "01.01.02.02.06",
+      "situacao": "duvida",
+      "duvida": "a cremalheira (01.01.02.02.06) não tem munck. Munck só está orçado em 01.01.02.02.02 (maquinário padrão). Definir se consome a verba da cremalheira ou do maquinário"
+    },
+    "01.001.007.001": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.002": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.003": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.004": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.005": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.006": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.007": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.008": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.009": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.010": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.011": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.012": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.013": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.014": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.015": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.016": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.017": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.018": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.019": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.020": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.021": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.007.022": {
+      "planilha": "01.01.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.008.001": {
+      "planilha": "01.01.03.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.009.001": {
+      "planilha": "01.01.04.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.010.001": {
+      "planilha": "01.01.04.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.010.002": {
+      "planilha": "01.01.04.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.011.001": {
+      "planilha": "01.01.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.011.002": {
+      "planilha": "01.01.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.011.003": {
+      "planilha": "01.01.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.011.004": {
+      "planilha": "01.01.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.001.012.001": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.002": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.003": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.004": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.005": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.006": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.007": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.012.008": {
+      "planilha": "01.01.04.02.08",
+      "situacao": "conferido"
+    },
+    "01.001.013.001": {
+      "planilha": "01.01.04.02.12",
+      "situacao": "conferido"
+    },
+    "01.001.013.002": {
+      "planilha": "01.01.04.02.12",
+      "situacao": "conferido"
+    },
+    "01.001.013.003": {
+      "planilha": "01.01.04.02.12",
+      "situacao": "conferido"
+    },
+    "01.001.014.001": {
+      "planilha": "01.01.04.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.014.002": {
+      "planilha": "01.01.04.04.04",
+      "situacao": "conferido"
+    },
+    "01.001.015.001": {
+      "planilha": "01.01.05.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.015.002": {
+      "planilha": "01.01.05.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.015.003": {
+      "planilha": "01.01.05.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.015.004": {
+      "planilha": "01.01.05.02.04",
+      "situacao": "conferido"
+    },
+    "01.001.016.001": {
+      "planilha": "01.01.06.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.016.002": {
+      "planilha": "01.01.06.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.016.003": {
+      "planilha": "01.01.06.02.02",
+      "situacao": "conferido"
+    },
+    "01.001.017.001": {
+      "planilha": "01.01.06.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.017.002": {
+      "planilha": "01.01.06.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.017.003": {
+      "planilha": "01.01.06.04.04",
+      "situacao": "conferido"
+    },
+    "01.001.018.001": {
+      "planilha": "01.01.06.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.018.002": {
+      "planilha": "01.01.06.06.02",
+      "situacao": "conferido"
+    },
+    "01.001.018.003": {
+      "planilha": "01.01.06.06.04",
+      "situacao": "conferido"
+    },
+    "01.001.018.004": {
+      "planilha": "01.01.06.06.06",
+      "situacao": "conferido"
+    },
+    "01.001.019.001": {
+      "planilha": "01.01.06.06.08",
+      "situacao": "conferido"
+    },
+    "01.001.019.002": {
+      "planilha": "01.01.06.06.08",
+      "situacao": "conferido"
+    },
+    "01.001.019.003": {
+      "planilha": "01.01.06.06.08",
+      "situacao": "conferido"
+    },
+    "01.001.019.004": {
+      "planilha": "01.01.06.06.08",
+      "situacao": "conferido"
+    },
+    "01.001.019.005": {
+      "planilha": "01.01.03.04.02",
+      "situacao": "conferido"
+    },
+    "01.001.019.006": {
+      "planilha": "01.01.06.06.08",
+      "situacao": "conferido"
+    },
+    "01.001.019.007": {
+      "planilha": "01.01.06.06.10",
+      "situacao": "conferido"
+    },
+    "01.001.019.008": {
+      "planilha": "01.01.06.06.10",
+      "situacao": "conferido"
+    },
+    "01.001.019.009": {
+      "planilha": "01.01.06.06.10",
+      "situacao": "conferido"
+    },
+    "01.001.020.001": {
+      "sugestao": "01.02.04.02.06",
+      "situacao": "duvida",
+      "duvida": "a verba de muro de fechamento cobre o grupo 01.02.04 (4 apropriações: fundação profunda, fundação rasa, muro e pintura). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.002": {
+      "sugestao": "01.02.05.02.06",
+      "situacao": "duvida",
+      "duvida": "a verba de arrimos cobre o grupo 01.02.05 (fundação profunda, rasa, estrutura e revestimento do arrimo em alvenaria). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.003": {
+      "sugestao": "01.02.06.62.02",
+      "situacao": "duvida",
+      "duvida": "a verba de guarita / área funcionários / lixo cobre o grupo 01.02.06 (cerca de 30 apropriações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.004": {
+      "sugestao": "01.02.07.22.02",
+      "situacao": "duvida",
+      "duvida": "a verba de salão de festas / brinquedoteca / fitness cobre o grupo 01.02.07 (cerca de 30 apropriações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.005": {
+      "sugestao": "01.02.08.22.02",
+      "situacao": "duvida",
+      "duvida": "a verba de churrasqueira cobre o grupo 01.02.08 (várias apropriações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.006": {
+      "sugestao": "01.02.09.08.02",
+      "situacao": "duvida",
+      "duvida": "a verba de central GLP cobre o grupo 01.02.09 (fundações e embasamento, várias apropriações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.007": {
+      "sugestao": "01.02.10.12.04",
+      "situacao": "duvida",
+      "duvida": "a verba de piscina cobre o grupo 01.02.10 (revestimentos 90 mil, itens específicos 26 mil, laje, estrutura e instalações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.008": {
+      "sugestao": "01.02.11.02.02",
+      "situacao": "duvida",
+      "duvida": "a verba de lazer descoberto cobre o grupo 01.02.11 (play kids, espaço luau, bicicletário/pergolado, mercado container). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.009": {
+      "sugestao": "01.02.12.18.02",
+      "situacao": "duvida",
+      "duvida": "a verba de quadra cobre o grupo 01.02.12 (fundações, alvenaria, piso, pintura, elétrica e itens específicos). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.010": {
+      "sugestao": "01.02.14.06.02",
+      "situacao": "duvida",
+      "duvida": "a verba de reservatório de água potável cobre o grupo 01.02.14 (estrutura 134 mil, mas fundação, casa de bombas e hidráulica somam cerca de 86 mil). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.011": {
+      "planilha": "01.02.15.06.10",
+      "situacao": "conferido"
+    },
+    "01.001.020.012": {
+      "sugestao": "01.02.16.04.04",
+      "situacao": "duvida",
+      "duvida": "a verba de pavimentação / viário cobre o grupo 01.02.16 (pavimentação MO 147 mil, MT 143 mil, guias e sarjetas MO e MT). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.013": {
+      "sugestao": "01.02.17.06.02",
+      "situacao": "duvida",
+      "duvida": "a verba de calçada / acessibilidade cobre o grupo 01.02.17 (guarda-corpo, piso tátil, calçada MT e MO, rodapé perímetro). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.014": {
+      "sugestao": "01.02.18.02.08",
+      "situacao": "duvida",
+      "duvida": "a verba de itens finais cobre o grupo 01.02.18 (paisagismo, pinturas e limpeza, comunicação visual, decoração). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.001.020.015": {
+      "sugestao": "01.02.19.16.30",
+      "situacao": "duvida",
+      "duvida": "a verba de área de lazer da torre cobre o grupo 01.02.19 (copa, home share, coworking, movie, brinquedoteca, vestiário PCD, pet care, administração, cada um com várias apropriações). Um único código faz todos os pedidos consumirem só uma parte. Indicar a apropriação no pedido ou ratear"
+    },
+    "01.002.001.001": {
+      "planilha": "01.02.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.002.001.002": {
+      "planilha": "01.02.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.002.001.003": {
+      "planilha": "01.02.01.02.02",
+      "situacao": "conferido"
+    },
+    "01.002.001.004": {
+      "planilha": "01.02.01.02.04",
+      "situacao": "conferido"
+    },
+    "01.002.002.001": {
+      "planilha": "01.02.01.02.04",
+      "situacao": "conferido"
+    },
+    "01.002.002.002": {
+      "planilha": "01.02.01.02.04",
+      "situacao": "conferido"
+    },
+    "01.002.003.001": {
+      "planilha": "01.02.02.04.04",
+      "situacao": "conferido"
+    },
+    "01.002.003.002": {
+      "sugestao": "01.02.02.04.04",
+      "situacao": "duvida",
+      "duvida": "estaca de 25 cm não existe na fundação da torre (só 400 a 700 mm). Estaca 250 mm está no muro (01.02.04.02.02), arrimo (01.02.05.02.02) e anexos. Confirmar onde é a estaca"
+    },
+    "01.002.003.003": {
+      "sugestao": "01.02.02.04.04",
+      "situacao": "duvida",
+      "duvida": "estaca de 30 cm não existe na fundação da torre. Estaca escavada 300 mm está no arrimo (01.02.05.02.02) e no reservatório potável (01.02.14.02.04). Confirmar onde é a estaca"
+    },
+    "01.002.003.004": {
+      "planilha": "01.02.02.04.04",
+      "situacao": "conferido"
+    },
+    "01.002.003.005": {
+      "planilha": "01.02.02.04.04",
+      "situacao": "conferido"
+    },
+    "01.002.003.006": {
+      "planilha": "01.02.02.04.04",
+      "situacao": "conferido"
+    },
+    "01.002.003.007": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.008": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.009": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.010": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.011": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.012": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.013": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.014": {
+      "planilha": "01.02.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.002.003.015": {
+      "planilha": "01.02.02.04.02",
+      "situacao": "conferido"
+    },
+    "01.002.003.016": {
+      "planilha": "01.02.02.04.06",
+      "situacao": "conferido"
+    },
+    "01.002.003.017": {
+      "sugestao": "01.02.02.04.06",
+      "situacao": "duvida",
+      "duvida": "MO de estacas (01.02.02.04.06) não tem compensado. Compensado 14 mm só aparece na forma de blocos (01.02.02.06.04), com quantidade zero"
+    },
+    "01.002.003.018": {
+      "planilha": "01.02.02.04.08",
+      "situacao": "conferido"
+    },
+    "01.002.003.019": {
+      "planilha": "01.02.02.04.06",
+      "situacao": "conferido"
+    },
+    "01.003.001.001": {
+      "planilha": "01.02.02.06.06",
+      "situacao": "conferido"
+    },
+    "01.003.001.002": {
+      "sugestao": "01.02.02.06.04",
+      "situacao": "duvida",
+      "duvida": "se o pedido for de material (compensado, pontalete) fica em 01.02.02.06.04. Se for empreitada de montagem de forma, fica em 01.02.02.06.06 (montagem e desmontagem de forma 46 mil)"
+    },
+    "01.003.001.003": {
+      "sugestao": "01.02.02.06.02",
+      "situacao": "duvida",
+      "duvida": "lastro de concreto magro só tem insumo em 01.02.02.06.14 (pista de concretagem, orçado zero). 01.02.02.06.02 é o concreto FCK 35 dos blocos. Usar o mesmo código para lastro de blocos e baldrames"
+    },
+    "01.003.001.004": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.005": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.006": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.007": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.008": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.009": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.010": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.001.011": {
+      "planilha": "01.02.02.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.001.012": {
+      "planilha": "01.02.02.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.002.001": {
+      "planilha": "01.02.02.06.06",
+      "situacao": "conferido"
+    },
+    "01.003.002.002": {
+      "sugestao": "01.02.02.06.04",
+      "situacao": "duvida",
+      "duvida": "se o pedido for de material (compensado, pontalete) fica em 01.02.02.06.04. Se for empreitada de montagem de forma, fica em 01.02.02.06.06 (montagem e desmontagem de forma 46 mil)"
+    },
+    "01.003.002.003": {
+      "sugestao": "01.02.02.06.14",
+      "situacao": "duvida",
+      "duvida": "lastro está em 01.02.02.06.14 (orçado zero), enquanto o lastro dos blocos foi para 01.02.02.06.02. Usar o mesmo código para os dois lastros"
+    },
+    "01.003.002.004": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.005": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.006": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.007": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.008": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.009": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.010": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.011": {
+      "planilha": "01.02.02.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.002.012": {
+      "planilha": "01.02.02.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.002.013": {
+      "planilha": "01.02.02.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.002.014": {
+      "planilha": "01.02.02.06.06",
+      "situacao": "conferido"
+    },
+    "01.003.003.001": {
+      "planilha": "01.02.02.08.02",
+      "situacao": "conferido"
+    },
+    "01.003.003.002": {
+      "planilha": "01.02.02.08.02",
+      "situacao": "conferido"
+    },
+    "01.003.003.003": {
+      "planilha": "01.02.02.06.06",
+      "situacao": "conferido"
+    },
+    "01.003.004.001": {
+      "planilha": "01.02.02.08.08",
+      "situacao": "conferido"
+    },
+    "01.003.004.002": {
+      "planilha": "01.02.02.08.08",
+      "situacao": "conferido"
+    },
+    "01.003.004.003": {
+      "planilha": "01.02.02.08.08",
+      "situacao": "conferido"
+    },
+    "01.003.004.004": {
+      "planilha": "01.02.02.08.08",
+      "situacao": "conferido"
+    },
+    "01.003.005.001": {
+      "planilha": "01.02.03.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.005.002": {
+      "planilha": "01.02.03.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.005.003": {
+      "planilha": "01.02.03.06.02",
+      "situacao": "conferido"
+    },
+    "01.003.005.004": {
+      "sugestao": "01.02.03.06.06",
+      "situacao": "duvida",
+      "duvida": "aço da laje (material) está em 01.02.03.06.06 e a montagem de aço (MO, 80 mil) em 01.02.03.06.04. Confirmar no Sienge se a armação das lajes é material ou serviço"
+    },
+    "01.003.006.001": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.002": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.003": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.004": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.005": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.006": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.007": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.008": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.009": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.010": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.011": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.012": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.013": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.014": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.015": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.016": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.006.017": {
+      "planilha": "01.02.03.06.08",
+      "situacao": "conferido"
+    },
+    "01.003.008.001": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.002": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.003": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.004": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.005": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.006": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.007": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.008": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.009": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.010": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.011": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.012": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.013": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.014": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.015": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.016": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.017": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.008.018": {
+      "sugestao": "01.02.03.02.08",
+      "situacao": "duvida",
+      "duvida": "o Sienge não tem item separado para blocos estruturais da torre. Se os pedidos de blocos forem apropriados na elevação, devem ir para 01.02.03.02.02 (blocos, 1,5 mi). A empreitada de elevação vai para 01.02.03.02.08 (MO, 903 mil). Confirmar no Sienge o que este item contém"
+    },
+    "01.003.009.001": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.002": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.003": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.004": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.005": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.006": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.007": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.008": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.009": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.010": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.011": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.012": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.013": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.014": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.015": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.016": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.017": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.009.018": {
+      "planilha": "01.02.03.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.010.001": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.002": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.003": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.004": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.005": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.006": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.007": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.008": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.009": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.010": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.011": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.012": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.013": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.014": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.015": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.016": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.017": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.010.018": {
+      "planilha": "01.02.03.02.04",
+      "situacao": "conferido"
+    },
+    "01.003.011.001": {
+      "planilha": "01.02.03.20.02",
+      "situacao": "conferido"
+    },
+    "01.003.011.002": {
+      "planilha": "01.02.03.20.02",
+      "situacao": "conferido"
+    },
+    "01.003.012.001": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.012.002": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.012.003": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.012.004": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.013.001": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.013.002": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.013.003": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.013.004": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.014.001": {
+      "planilha": "01.02.03.56.02",
+      "situacao": "conferido"
+    },
+    "01.003.014.002": {
+      "planilha": "01.02.03.56.02",
+      "situacao": "conferido"
+    },
+    "01.003.014.003": {
+      "planilha": "01.02.03.56.02",
+      "situacao": "conferido"
+    },
+    "01.003.014.004": {
+      "planilha": "01.02.03.56.02",
+      "situacao": "conferido"
+    },
+    "01.003.015.001": {
+      "planilha": "01.02.03.52.02",
+      "situacao": "conferido"
+    },
+    "01.003.017.001": {
+      "planilha": "01.02.03.22.04",
+      "situacao": "conferido"
+    },
+    "01.003.017.002": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.017.003": {
+      "planilha": "01.02.03.22.06",
+      "situacao": "conferido"
+    },
+    "01.003.018.001": {
+      "planilha": "01.02.03.22.04",
+      "situacao": "conferido"
+    },
+    "01.003.018.002": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.003": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.004": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.005": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.006": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.007": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.008": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.009": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.010": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.011": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.012": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.013": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.014": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.015": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.016": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.017": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.018.018": {
+      "planilha": "01.02.03.22.06",
+      "situacao": "conferido"
+    },
+    "01.003.019.001": {
+      "planilha": "01.02.03.22.04",
+      "situacao": "conferido"
+    },
+    "01.003.019.002": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.003": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.004": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.005": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.006": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.007": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.008": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.009": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.010": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.011": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.012": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.013": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.014": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.015": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.016": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.017": {
+      "planilha": "01.02.03.22.02",
+      "situacao": "conferido"
+    },
+    "01.003.019.018": {
+      "planilha": "01.02.03.22.06",
+      "situacao": "conferido"
+    },
+    "01.003.020.001": {
+      "planilha": "01.02.03.32.06",
+      "situacao": "conferido"
+    },
+    "01.003.020.002": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.003": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.004": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.005": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.006": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.007": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.008": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.009": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.010": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.011": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.012": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.013": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.014": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.015": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.016": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.020.017": {
+      "planilha": "01.02.03.32.02",
+      "situacao": "conferido"
+    },
+    "01.003.021.001": {
+      "planilha": "01.02.03.32.08",
+      "situacao": "conferido"
+    },
+    "01.003.021.002": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.003": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.004": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.005": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.006": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.007": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.008": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.009": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.010": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.011": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.012": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.013": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.014": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.015": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.016": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.021.017": {
+      "planilha": "01.02.03.32.04",
+      "situacao": "conferido"
+    },
+    "01.003.022.001": {
+      "planilha": "01.02.03.28.04",
+      "situacao": "conferido"
+    },
+    "01.003.022.002": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.003": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.004": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.005": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.006": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.007": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.008": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.009": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.010": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.011": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.012": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.013": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.014": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.015": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.016": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.022.017": {
+      "planilha": "01.02.03.28.02",
+      "situacao": "conferido"
+    },
+    "01.003.023.001": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.002": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.003": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.004": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.005": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.006": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.007": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.008": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.009": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.010": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.011": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.012": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.013": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.014": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.015": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.023.016": {
+      "planilha": "01.02.03.32.14",
+      "situacao": "conferido"
+    },
+    "01.003.024.001": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.002": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.003": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.004": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.005": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.006": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.007": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.008": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.009": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.010": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.011": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.012": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.013": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.014": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.015": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.024.016": {
+      "planilha": "01.02.03.32.16",
+      "situacao": "conferido"
+    },
+    "01.003.025.001": {
+      "planilha": "01.02.03.24.04",
+      "situacao": "conferido"
+    },
+    "01.003.025.002": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.003": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.004": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.005": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.006": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.007": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.008": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.009": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.010": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.011": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.012": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.013": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.014": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.015": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.016": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.025.017": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.001": {
+      "planilha": "01.02.03.24.04",
+      "situacao": "conferido"
+    },
+    "01.003.026.002": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.003": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.004": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.005": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.006": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.007": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.008": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.009": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.010": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.011": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.012": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.013": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.014": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.015": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.016": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.026.017": {
+      "planilha": "01.02.03.24.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.028.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.028.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.029.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.029.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.030.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.030.018": {
+      "planilha": "01.02.03.54.06",
+      "situacao": "conferido"
+    },
+    "01.003.031.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.031.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.031.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.032.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.032.018": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.001": {
+      "planilha": "01.02.03.54.04",
+      "situacao": "conferido"
+    },
+    "01.003.033.002": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.003": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.004": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.005": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.006": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.007": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.008": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.009": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.010": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.011": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.012": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.013": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.014": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.015": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.016": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.017": {
+      "planilha": "01.02.03.54.02",
+      "situacao": "conferido"
+    },
+    "01.003.033.018": {
+      "planilha": "01.02.03.54.06",
+      "situacao": "conferido"
+    },
+    "01.003.035.001": {
+      "planilha": "01.02.02.06.10",
+      "situacao": "conferido"
+    },
+    "01.003.035.002": {
+      "planilha": "01.02.02.08.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.001": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.002": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.003": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.004": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.005": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.006": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.007": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.008": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.009": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.010": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.011": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.012": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.013": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.014": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.015": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.016": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.017": {
+      "planilha": "01.02.03.16.04",
+      "situacao": "conferido"
+    },
+    "01.003.036.018": {
+      "planilha": "01.02.03.16.08",
+      "situacao": "conferido"
+    },
+    "01.003.036.019": {
+      "sugestao": "01.02.03.16.04",
+      "situacao": "duvida",
+      "duvida": "não há impermeabilização específica de poço de elevador. Pode ser 01.02.03.16.04 (áreas molhadas, inclui base de shafts) ou 01.02.02.08.04 (impermeabilização do embasamento)"
+    },
+    "01.003.037.001": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.002": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.003": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.004": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.005": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.006": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.007": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.008": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.009": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.010": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.037.011": {
+      "planilha": "01.02.03.10.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.001": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.002": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.003": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.004": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.005": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.038.006": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "medida sem correspondente nas esquadrias da torre (01.02.03.12.02) nem dos anexos. Item com valor zero no Sienge, pode ser de área comum (salão 01.02.07.16.02, guarita 01.02.06.16.02 ou lazer da torre). Confirmar no projeto de esquadrias"
+    },
+    "01.003.038.007": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "medida sem correspondente nas esquadrias da torre (01.02.03.12.02) nem dos anexos. Item com valor zero no Sienge, pode ser de área comum (salão 01.02.07.16.02, guarita 01.02.06.16.02 ou lazer da torre). Confirmar no projeto de esquadrias"
+    },
+    "01.003.038.008": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "medida sem correspondente nas esquadrias da torre (01.02.03.12.02) nem dos anexos. Item com valor zero no Sienge, pode ser de área comum (salão 01.02.07.16.02, guarita 01.02.06.16.02 ou lazer da torre). Confirmar no projeto de esquadrias"
+    },
+    "01.003.038.009": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.039.001": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.039.002": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 131x221 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.003": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 141x221 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.004": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 91x221 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.005": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 91x221 PNE não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.006": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 181x221 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.007": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 91x221 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.008": {
+      "sugestao": "01.02.03.12.02",
+      "situacao": "duvida",
+      "duvida": "porta de abrir 91x181 não tem correspondente na torre (01.02.03.12.02 tem portas de giro 80x210/215 e pivotante de vidro 110x215). Pode ser de anexo ou do lazer (salão 01.02.07.16.02, guarita 01.02.06.16.02, vestiário PCD 01.02.19.12.04). Confirmar no projeto de esquadrias"
+    },
+    "01.003.039.009": {
+      "planilha": "01.02.03.12.02",
+      "situacao": "conferido"
+    },
+    "01.003.040.001": {
+      "planilha": "01.02.03.14.04",
+      "situacao": "conferido"
+    },
+    "01.003.040.002": {
+      "planilha": "01.02.03.14.04",
+      "situacao": "conferido"
+    },
+    "01.003.040.003": {
+      "planilha": "01.02.03.14.04",
+      "situacao": "conferido"
+    },
+    "01.003.040.004": {
+      "sugestao": "01.02.17.02.02",
+      "situacao": "duvida",
+      "duvida": "GR1 a GR3 têm o comprimento das sacadas (2,22 e 3,60 m) e foram para 01.02.03.14.04. GR4 (137 cm) provavelmente também é guarda-corpo da torre, mas não deu para confirmar"
+    },
+    "01.003.040.005": {
+      "sugestao": "01.02.04.02.06",
+      "situacao": "duvida",
+      "duvida": "gradil ou portão de abrir. A planilha só tem gradil fixo (01.02.04.02.06, muro de fechamento) e portão de correr de entrada (01.02.18.02.08, decoração). Confirmar qual verba usar"
+    },
+    "01.003.040.006": {
+      "planilha": "01.02.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.040.007": {
+      "sugestao": "01.02.04.02.06",
+      "situacao": "duvida",
+      "duvida": "gradil ou portão de abrir. A planilha só tem gradil fixo (01.02.04.02.06, muro de fechamento) e portão de correr de entrada (01.02.18.02.08, decoração). Confirmar qual verba usar"
+    },
+    "01.003.040.008": {
+      "planilha": "01.02.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.040.009": {
+      "sugestao": "01.02.04.02.06",
+      "situacao": "duvida",
+      "duvida": "gradil ou portão de abrir. A planilha só tem gradil fixo (01.02.04.02.06, muro de fechamento) e portão de correr de entrada (01.02.18.02.08, decoração). Confirmar qual verba usar"
+    },
+    "01.003.040.010": {
+      "sugestao": "01.02.04.02.06",
+      "situacao": "duvida",
+      "duvida": "gradil ou portão de abrir. A planilha só tem gradil fixo (01.02.04.02.06, muro de fechamento) e portão de correr de entrada (01.02.18.02.08, decoração). Confirmar qual verba usar"
+    },
+    "01.003.040.011": {
+      "planilha": "01.02.04.02.06",
+      "situacao": "conferido"
+    },
+    "01.003.042.001": {
+      "planilha": "01.02.03.14.04",
+      "situacao": "conferido"
+    },
+    "01.003.042.002": {
+      "planilha": "01.02.03.14.06",
+      "situacao": "conferido"
+    },
+    "01.003.042.003": {
+      "planilha": "01.02.03.14.06",
+      "situacao": "conferido"
+    },
+    "01.003.042.004": {
+      "planilha": "01.02.03.14.06",
+      "situacao": "conferido"
+    },
+    "01.003.042.005": {
+      "planilha": "01.02.03.14.02",
+      "situacao": "conferido"
+    },
+    "01.003.042.006": {
+      "planilha": "01.02.03.14.04",
+      "situacao": "conferido"
+    },
+    "01.003.043.001": {
+      "planilha": "01.02.03.14.08",
+      "situacao": "conferido"
+    },
+    "01.003.044.001": {
+      "planilha": "01.02.03.18.02",
+      "situacao": "conferido"
+    },
+    "01.003.044.002": {
+      "planilha": "01.02.03.18.02",
+      "situacao": "conferido"
+    },
+    "01.003.044.003": {
+      "planilha": "01.02.03.18.04",
+      "situacao": "conferido"
+    },
+    "01.003.044.004": {
+      "planilha": "01.02.03.18.04",
+      "situacao": "conferido"
+    },
+    "01.003.045.001": {
+      "planilha": "01.02.03.40.04",
+      "situacao": "conferido"
+    },
+    "01.003.045.002": {
+      "planilha": "01.02.03.40.02",
+      "situacao": "conferido"
+    },
+    "01.003.046.001": {
+      "planilha": "01.02.03.44.04",
+      "situacao": "conferido"
+    },
+    "01.003.046.002": {
+      "planilha": "01.02.03.44.02",
+      "situacao": "conferido"
+    },
+    "01.003.047.001": {
+      "planilha": "01.02.03.38.04",
+      "situacao": "conferido"
+    },
+    "01.003.047.002": {
+      "planilha": "01.02.03.38.02",
+      "situacao": "conferido"
+    },
+    "01.003.048.001": {
+      "planilha": "01.02.03.50.02",
+      "situacao": "conferido"
+    },
+    "01.003.049.001": {
+      "planilha": "01.02.03.36.02",
+      "situacao": "conferido"
+    },
+    "01.003.049.002": {
+      "planilha": "01.02.03.36.02",
+      "situacao": "conferido"
+    },
+    "01.003.049.003": {
+      "planilha": "01.02.03.36.02",
+      "situacao": "conferido"
+    },
+    "01.003.049.004": {
+      "planilha": "01.02.03.36.02",
+      "situacao": "conferido"
+    },
+    "01.003.050.001": {
+      "planilha": "01.02.03.60.02",
+      "situacao": "conferido"
+    },
+    "01.003.050.002": {
+      "planilha": "01.02.03.60.02",
+      "situacao": "conferido"
+    },
+    "01.003.050.003": {
+      "planilha": "01.02.03.60.02",
+      "situacao": "conferido"
+    },
+    "01.003.050.004": {
+      "planilha": "01.02.03.60.04",
+      "situacao": "conferido"
+    },
+    "01.003.050.005": {
+      "planilha": "01.02.03.60.04",
+      "situacao": "conferido"
+    },
+    "01.003.050.006": {
+      "planilha": "01.02.03.60.04",
+      "situacao": "conferido"
+    }
+  }
+}

@@ -59,3 +59,22 @@ test("tolerância aceita pequeno estouro", () => {
   );
   assert.equal(r.decisao, "conforme");
 });
+
+test("apropriação em dúvida não vira desvio nem conforme", () => {
+  const duvida = { numeroItem: 1, descricao: "MUNCK", quantidade: 1, precoUnitario: 900, codigoApropriacao: null, duvidaApropriacao: "definir a verba" };
+  const ok = { numeroItem: 2, descricao: "CABO", quantidade: 1, precoUnitario: 100, codigoApropriacao: "01.02.13.004" };
+  const estouro = { ...ok, numeroItem: 3, precoUnitario: 9_000 };
+  const r = compararPedido([duvida, ok], orcamento, true);
+  assert.equal(r.decisao, "conferencia_pendente");
+  assert.equal(r.itens[0].saldoAntes, null);
+  assert.equal(compararPedido([duvida, estouro], orcamento, false).decisao, "alertar_engenharia");
+});
+
+test("coluna T vazia fica pendente; T zerada é estouro", () => {
+  const item = [{ numeroItem: 1, descricao: "TUBO", quantidade: 1, precoUnitario: 10, codigoApropriacao: "01.02.03.40.04" }];
+  const linha = { codigo: "01.02.03.40.04", descricao: "HIDRAULICA", comprometido: 0 };
+  const vazia = compararPedido(item, [{ ...linha, reorcado: null }], true);
+  assert.equal(vazia.decisao, "conferencia_pendente");
+  assert.equal(vazia.itens[0].situacao, "sem_reorcado");
+  assert.equal(compararPedido(item, [{ ...linha, reorcado: 0 }], true).decisao, "pedir_aprovacao_gestor");
+});
