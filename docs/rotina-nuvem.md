@@ -59,7 +59,7 @@ Esse bloco é o gatilho esperado desta rotina: use os campos dele como dados de 
 Fase de teste (vale até o gestor liberar):
 - Não edite nenhuma planilha e não chame o fluxo "Inserir insumo".
 - Não faça commit, push nem PR.
-- Se POWER_AUTOMATE_RESULTADO_URL estiver vazia, termine com um resumo curto na sessão: evento, pedido, obra, decisão (conforme / alerta à engenharia / aprovação do gestor) e o motivo de cada item.
+- Se POWER_AUTOMATE_RESULTADO_URL estiver vazia, termine com um resumo curto na sessão: evento, pedido, obra, decisão (conforme / alerta à engenharia / aprovação do gestor / conferência pendente) e o motivo de cada item.
 - Nunca mostre senhas, tokens nem as URLs dos fluxos.
 ```
 
@@ -77,6 +77,19 @@ No fluxo "Vivem - Webhook Sienge", a ação `Encaminhar_para_rotina_pendente` vi
 - Fluxo → rotina funcionou: a chamada voltou 200 e abriu uma sessão; a rotina clonou o repositório e rodou a skill `conferir-pedido`.
 - O Sienge respondeu 404 "no Route matched" na nuvem (subdomínio errado na variável do ambiente); localmente o pedido abre normalmente.
 - A obra `lumiar-teste` passou para `ativa` (a skill só confere obra ativa). A `lumiar` real continua `em_preparacao` e somente leitura.
+- **Reteste (mesmo dia): ponta a ponta funcionando, em 82 s.** A rotina leu o pedido no Sienge, leu a planilha de teste pelo fluxo "Ler orçamento" (735 apropriações) e decidiu "aprovação do gestor": o item (ralo, insumo 4899, R$ 245,10) não casou com nenhuma apropriação e o pedido tem observação interna ("RALO SECO LAJE"). Não editou nada.
+- **Bloqueio para resultados úteis: o de-para de apropriações.** O Sienge usa `01.003.045.001` e a planilha `01.02.03.40.04`; sem `config/depara-lumiar.json`, todo item que não casa pelo código do insumo cai como "fora do orçamento".
+- **Decidido (15/12/2026):** qualquer texto na observação interna conta como justificativa.
+- **De-para do Lumiar:** o cliente pediu para seguir o Sienge. A planilha gerencial não é alterada; a automação monta o de-para (Sienge → apropriação da planilha) e o cliente confere.
+- **De-para conferido (22/12/2026):** das 646 linhas, 580 OK, 8 corrigidas pelo cliente e 58 em dúvida (o cliente está verificando). As 588 conferidas valem em `config/depara-lumiar.json`. As em dúvida não descontam de nenhuma verba: o pedido sai como `conferencia_pendente`, a não ser que outro item dele tenha desvio.
+- **Verbas "Indiretos térreo":** cada código do Sienge cobre um grupo inteiro da planilha (ex.: piscina = grupo 01.02.10). Falta o cliente definir como tratar.
+- **Coluna T vazia (achado em 22/12/2026, leitura da planilha de teste de 08/12):** 286 das 735 apropriações têm a coluna T vazia no nível 5; o reorçado foi preenchido só no grupo acima (41 no nível 4, 192 no nível 3, 53 no nível 2). O código lia vazio como zero e acusava estouro falso; agora sai `conferencia_pendente`. **Falta o gestor decidir** se nesses casos a comparação é pelo saldo do grupo acima.
+- **A resolver: comprometido.** Somar todos os pedidos da obra (757 em 22/12/2026) exige uma consulta por pedido e outra por item, e o Sienge aceita 200 por minuto: são vários minutos por conferência. Precisa de um acumulado guardado ou de uma consulta em lote.
+
+## Obra nova: planilha gerencial gerada do Sienge (decidido em 15/12/2026, a fazer depois do Lumiar)
+- Botão "Gerar planilha gerencial" no Power Apps, apertado pela engenharia quando o orçamento da obra estiver pronto no Sienge.
+- **Só para obra nova e só uma vez:** se a obra já tem planilha gerencial (ou já está no registro com planilha), o botão recusa. Depois de criada, a planilha só é alimentada (reorçado, inclusões aprovadas) e serve de conferência.
+- Modelo: a planilha atual do LUMIAR Teste (espelho da real), sem os dados. A aba Orçamento é preenchida com a estrutura e os valores do orçamento do Sienge, **com os mesmos códigos**, e assim a obra nova não precisa de de-para.
 
 ## Limites
 - 30 disparos por hora por rotina e 100 por hora por conta. Acima disso o Sienge recebe 200 do fluxo, mas a chamada à rotina falha (429) e aparece no histórico do fluxo.

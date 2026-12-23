@@ -46,7 +46,8 @@ export interface Apropriacao {
   codigo: string;
   descricao: string;
   orcadoOriginal: number;
-  reorcado: number;
+  /** null = célula da coluna T vazia (reorçado não definido), diferente de zero. */
+  reorcado: number | null;
   itens: ItemOrcado[];
   /** Linha onde um insumo novo deve ser inserido (logo após o último item da apropriação). */
   linhaParaInserir: number;
@@ -73,7 +74,7 @@ export function lerOrcamento(linhas: LinhaPlanilha[], layout: LayoutOrcamento): 
         codigo,
         descricao: texto(l[c.descricao]) ?? "",
         orcadoOriginal: numero(l[c.orcadoOriginal]) ?? 0,
-        reorcado: numero(l[c.reorcado]) ?? 0,
+        reorcado: numero(l[c.reorcado]),
         itens: [],
         linhaParaInserir: numeroLinha + 1,
       };
