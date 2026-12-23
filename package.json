@@ -9,6 +9,7 @@
   },
   "scripts": {
     "test": "node --test \"tests/**/*.test.ts\"",
-    "checar-registro": "node src/cli/checar-registro.ts"
+    "checar-registro": "node src/cli/checar-registro.ts",
+    "atualizar-acumulado": "node --env-file-if-exists=.env src/cli/atualizar-acumulado.ts"
   }
 }

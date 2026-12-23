@@ -6,3 +6,6 @@ node_modules/
 .DS_Store
 tmp/
 revisao/
+
+# Valores dos pedidos da obra: dado financeiro, fica fora do repositório
+dados/

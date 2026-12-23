@@ -1,9 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { compararPedido, type LinhaOrcamento } from "../src/regras/pedido-orcamento.ts";
+import { compararPedido, verbaDaLinha, type LinhaOrcamento } from "../src/regras/pedido-orcamento.ts";
 
 const orcamento: LinhaOrcamento[] = [
-  { codigo: "01.02.13.004", descricao: "MATERIAIS ELETRICOS", reorcado: 10_000, comprometido: 6_000 },
+  { codigo: "01.02.13.004", descricao: "MATERIAIS ELETRICOS", reorcado: 10_000, reorcadoItens: 0, orcadoOriginal: 1, comprometido: 6_000 },
 ];
 
 test("pedido dentro do saldo é conforme", () => {
@@ -70,11 +70,20 @@ test("apropriação em dúvida não vira desvio nem conforme", () => {
   assert.equal(compararPedido([duvida, estouro], orcamento, false).decisao, "alertar_engenharia");
 });
 
-test("coluna T vazia fica pendente; T zerada é estouro", () => {
-  const item = [{ numeroItem: 1, descricao: "TUBO", quantidade: 1, precoUnitario: 10, codigoApropriacao: "01.02.03.40.04" }];
-  const linha = { codigo: "01.02.03.40.04", descricao: "HIDRAULICA", comprometido: 0 };
-  const vazia = compararPedido(item, [{ ...linha, reorcado: null }], true);
-  assert.equal(vazia.decisao, "conferencia_pendente");
-  assert.equal(vazia.itens[0].situacao, "sem_reorcado");
-  assert.equal(compararPedido(item, [{ ...linha, reorcado: 0 }], true).decisao, "pedir_aprovacao_gestor");
+test("coluna T vazia compara com o orçamento inicial; T zerada continua valendo zero", () => {
+  const item = [{ numeroItem: 1, descricao: "TUBO", quantidade: 1, precoUnitario: 100, codigoApropriacao: "01.02.03.40.04" }];
+  const linha = { codigo: "01.02.03.40.04", descricao: "HIDRAULICA", comprometido: 950, reorcadoItens: 900, orcadoOriginal: 1_000 };
+  const r = compararPedido(item, [{ ...linha, reorcado: null }], true);
+  assert.equal(r.itens[0].base, "orcado_original");
+  assert.equal(r.itens[0].saldoDepois, -50);
+  assert.equal(r.decisao, "pedir_aprovacao_gestor");
+  assert.equal(compararPedido(item, [{ ...linha, comprometido: 0, reorcado: null }], true).decisao, "conforme");
+  assert.equal(compararPedido(item, [{ ...linha, comprometido: 0, reorcado: 0 }], true).itens[0].saldoDepois, -100);
+});
+
+test("total da T vazio: soma dos itens vale quando é maior que o inicial; T preenchida vale sempre", () => {
+  const linha = { codigo: "x", descricao: "MO", comprometido: 0, reorcadoItens: 521_914, orcadoOriginal: 163_570 };
+  assert.deepEqual(verbaDaLinha({ ...linha, reorcado: null }), { valor: 521_914, base: "reorcado_itens" });
+  assert.deepEqual(verbaDaLinha({ ...linha, reorcado: null, reorcadoItens: 7_199 }), { valor: 163_570, base: "orcado_original" });
+  assert.deepEqual(verbaDaLinha({ ...linha, reorcado: 100 }), { valor: 100, base: "reorcado" });
 });
