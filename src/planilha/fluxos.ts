@@ -154,10 +154,11 @@ export class ClienteFluxos {
     this.limiteMs = opcoes.limiteMs ?? 15 * 60_000;
   }
 
+  /** Só a URL de leitura é obrigatória; a de inclusão é cobrada ao incluir. */
   static doAmbiente(env: NodeJS.ProcessEnv = process.env): ClienteFluxos {
     const lerOrcamento = env.POWER_AUTOMATE_LER_ORCAMENTO_URL ?? "";
     const inserirInsumo = env.POWER_AUTOMATE_INSERIR_INSUMO_URL ?? "";
-    if (!lerOrcamento || !inserirInsumo) throw new Error("URLs dos fluxos do Power Automate não configuradas");
+    if (!lerOrcamento) throw new Error("POWER_AUTOMATE_LER_ORCAMENTO_URL não configurada");
     return new ClienteFluxos({ lerOrcamento, inserirInsumo });
   }
 
@@ -175,6 +176,7 @@ export class ClienteFluxos {
 
   async inserirInsumo(obra: Obra, arquivo: ArquivoPlanilha, apropriacao: Apropriacao, insumo: InsumoAprovado): Promise<RespostaInsercao> {
     garantirEscritaPermitida(obra, arquivo);
+    if (!this.urlInserir) throw new Error("POWER_AUTOMATE_INSERIR_INSUMO_URL não configurada");
     return this.post<RespostaInsercao>(this.urlInserir, { arquivo: comSite(obra, arquivo), ...parametrosInsercao(obra, apropriacao, insumo) });
   }
 

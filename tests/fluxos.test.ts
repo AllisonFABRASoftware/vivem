@@ -116,3 +116,11 @@ test("obra de teste não escreve em arquivo da pasta real", () => {
   assert.throws(() => garantirEscritaPermitida(obra, arquivoReal), /não pertence/);
   assert.doesNotThrow(() => garantirEscritaPermitida(obra, arquivo));
 });
+
+test("sem a URL de inclusão, a leitura funciona e a inclusão é recusada", async () => {
+  const c = ClienteFluxos.doAmbiente({ POWER_AUTOMATE_LER_ORCAMENTO_URL: "https://fluxo/ler" });
+  const ap = { linha: 17, codigo: "01.01.01.02.02", descricao: "X", orcadoOriginal: 0, reorcado: 0, itens: [], linhaParaInserir: 18 };
+  const insumo = { insumo: "1", descricao: "X", unidade: "UN", quantidade: 1, precoUnitario: 1, observacao: "" };
+  await assert.rejects(c.inserirInsumo(obra, arquivo, ap, insumo), /INSERIR_INSUMO_URL não configurada/);
+  assert.throws(() => ClienteFluxos.doAmbiente({}), /LER_ORCAMENTO_URL não configurada/);
+});
