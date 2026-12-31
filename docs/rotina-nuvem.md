@@ -91,6 +91,9 @@ No fluxo "Vivem - Webhook Sienge", a ação `Encaminhar_para_rotina_pendente` vi
   - Atualizar pelo computador: `npm run atualizar-acumulado -- 2014` (com a URL no `.env`, grava também no OneDrive; na primeira vez usa a cópia local).
   - Para refazer do zero, apagar o arquivo do OneDrive e a cópia local e rodar o mesmo comando (cerca de 20 a 30 min para 757 pedidos).
 
+- **Acumulado na nuvem funcionando (30/12/2026):** pedido 831 conferido com o acumulado do OneDrive; comprometido e valor fora da soma iguais ao cálculo local.
+- Quando o Excel responde 502, a leitura da planilha pode passar de 15 min (pedido 827 levou 25 min, com uma segunda tentativa).
+
 ## Obra nova: planilha gerencial gerada do Sienge (decidido em 15/12/2026, a fazer depois do Lumiar)
 - Botão "Gerar planilha gerencial" no Power Apps, apertado pela engenharia quando o orçamento da obra estiver pronto no Sienge.
 - **Só para obra nova e só uma vez:** se a obra já tem planilha gerencial (ou já está no registro com planilha), o botão recusa. Depois de criada, a planilha só é alimentada (reorçado, inclusões aprovadas) e serve de conferência.
