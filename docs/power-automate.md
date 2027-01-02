@@ -28,13 +28,14 @@ URLs dos gatilhos vão em `POWER_AUTOMATE_LER_ORCAMENTO_URL` e `POWER_AUTOMATE_I
 - Conexão: SharePoint da conta de Tecnologia.
 - Testado: pasta da obra real recusada, arquivo ausente, gravação, leitura com acentos e gravação por cima.
 
-## Resultado (`Vivem - Resultado`, criado e testado em 02/01/2027, ainda sem avisos)
+## Resultado (`Vivem - Resultado`, criado e testado em 02/01/2027)
 - HTTP (POST) com a pendência de `montarPendencia`, enviada por `enviarResultado` (`src/resultado.ts`). URL em `POWER_AUTOMATE_RESULTADO_URL` (secreta).
 - Grava na lista **Pendencias** do site privado https://vivem.sharepoint.com/sites/automacao-vivem (criado pela conta de Tecnologia, única com acesso). Uma linha por pedido (`Chave` única).
 - Mesma `Assinatura`: não altera nada e devolve `sem_mudanca`, para a decisão já tomada não se perder. Assinatura diferente: atualiza a linha e volta a situação calculada.
 - Roda uma chamada por vez (o Sienge manda dois avisos do mesmo pedido). Resposta assíncrona, com `{ok, acao}`.
 - **Trava:** só aceita `ambiente` = `teste`; o resto recebe 400. Para liberar a produção, mudar a condição `Dados_validos`.
-- Falta: avisar quem precisa agir (`papel`, `avisarEmail`).
+- **Aviso por e-mail** (Outlook da conta de Tecnologia): só quando a pendência é criada ou muda e há quem aja (`papel` gestor ou engenharia). Vai para o responsável do registro (`responsaveis` em `config/obras.json`), com cópia para a Tecnologia durante os testes. Sem responsável, ou com endereço fora de `@vivem.com.br`, vai só para a Tecnologia. A resposta traz `aviso`: `enviado`, `falhou` ou `nao_necessario`.
+- Falta: responsável da engenharia no registro.
 
 ## Demais fluxos
 
