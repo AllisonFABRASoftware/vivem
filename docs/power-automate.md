@@ -28,6 +28,14 @@ URLs dos gatilhos vão em `POWER_AUTOMATE_LER_ORCAMENTO_URL` e `POWER_AUTOMATE_I
 - Conexão: SharePoint da conta de Tecnologia.
 - Testado: pasta da obra real recusada, arquivo ausente, gravação, leitura com acentos e gravação por cima.
 
+## Resultado (`Vivem - Resultado`, criado e testado em 02/01/2027, ainda sem avisos)
+- HTTP (POST) com a pendência de `montarPendencia`, enviada por `enviarResultado` (`src/resultado.ts`). URL em `POWER_AUTOMATE_RESULTADO_URL` (secreta).
+- Grava na lista **Pendencias** do site privado https://vivem.sharepoint.com/sites/automacao-vivem (criado pela conta de Tecnologia, única com acesso). Uma linha por pedido (`Chave` única).
+- Mesma `Assinatura`: não altera nada e devolve `sem_mudanca`, para a decisão já tomada não se perder. Assinatura diferente: atualiza a linha e volta a situação calculada.
+- Roda uma chamada por vez (o Sienge manda dois avisos do mesmo pedido). Resposta assíncrona, com `{ok, acao}`.
+- **Trava:** só aceita `ambiente` = `teste`; o resto recebe 400. Para liberar a produção, mudar a condição `Dados_validos`.
+- Falta: avisar quem precisa agir (`papel`, `avisarEmail`).
+
 ## Demais fluxos
 
 | Fluxo | Gatilho | O que faz |
@@ -35,7 +43,6 @@ URLs dos gatilhos vão em `POWER_AUTOMATE_LER_ORCAMENTO_URL` e `POWER_AUTOMATE_I
 | **Webhook Sienge** | HTTP (POST) registrado no Sienge (`POST /hooks`) para `PURCHASE_ORDER_ITEM_MODIFIED`, `PURCHASE_ORDER_AUTHORIZATION_CHANGED`, `COST_CENTER_CREATED`, `BUILDING_COST_ESTIMATION_UPDATED` | Responde 200 na hora (o Sienge exige até 2,5 s), confere o `token`, e chama a rotina do Claude pela API dela com o evento |
 | **Recebimento** | Item criado na lista "Recebimentos" (Power Apps) | Chama a rotina do Claude com obra, pedido e fotos |
 | **Decisão do gestor** | Item alterado na lista "Pendências" com situação Aprovado/Recusado | Chama a rotina do Claude com a decisão |
-| **Resultado** | HTTP (POST) chamado pelo Claude (`POWER_AUTOMATE_RESULTADO_URL`) | Cria/atualiza o item em "Pendências" e manda push (Power Apps Notification) para quem precisa agir |
 
 ## Resultado do primeiro teste (08/12/2026, planilha da pasta LUMIAR Teste)
 - A aba inteira (6.631 linhas × 15 colunas, ~1 MB) volta numa chamada só: 735 apropriações e 5.528 itens lidos pelo `lerOrcamento`.

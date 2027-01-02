@@ -132,7 +132,7 @@ export function compararPedido(
         saldoAntes,
         saldoDepois,
         base,
-        motivo: `"${item.descricao}" passa o saldo de ${linha.codigo} em R$ ${(-saldoDepois).toFixed(2)}${sufixo}`,
+        motivo: `"${item.descricao}" passa o saldo de ${linha.codigo} em ${reais(-saldoDepois)}${sufixo}`,
       };
     }
     return { numeroItem: item.numeroItem, situacao: "conforme", valorItem, saldoAntes, saldoDepois, base, motivo: `dentro do saldo${sufixo}` };
@@ -148,6 +148,11 @@ export function compararPedido(
       ? "pedir_aprovacao_gestor"
       : "alertar_engenharia";
   return { decisao, itens: resultados };
+}
+
+/** Ex.: R$ 1.698,18 */
+export function reais(v: number): string {
+  return `R$ ${v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 }
 
 function arred(v: number): number {
