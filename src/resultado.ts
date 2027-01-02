@@ -6,6 +6,8 @@ import type { Pendencia } from "./regras/pendencia.ts";
 export interface RespostaResultado {
   ok: boolean;
   acao: "criada" | "atualizada" | "sem_mudanca";
+  /** "falhou": a pendência foi gravada, mas o e-mail não saiu e não será tentado de novo. */
+  aviso: "enviado" | "falhou" | "nao_necessario";
 }
 
 export async function enviarResultado(obra: Obra, pendencia: Pendencia, opcoes: OpcoesFluxo & { url?: string } = {}): Promise<RespostaResultado> {
